@@ -2,3 +2,6 @@
 2)if you want to use all columns the use * with select to select all coumns to return the matching records:
 
 3)if you want to sity like usa then use code like city ="USA";
+4)here if you want to count the total no of city in the table and then you have to use COUNT() FOR THIS:
+
+5)IF YOU HAVE TO SORT THE NAME OR ANTHING IN SQL BY THIER LAST 3 2 OR ANY CHAR USE SIMPKE RIGHT LIKE ORDER BY RIGHT(NAME,3)  ,   AND ORDER BY LEFT(NAME,3) SO THESE ARE THE METHODS TO SORT THIS AND FROM FIRST 3 CHARS AND LAST 3 CHARS
