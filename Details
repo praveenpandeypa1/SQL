@@ -1,0 +1,4 @@
+1) if you want to select single column then use select with the column name:
+2)if you want to use all columns the use * with select to select all coumns to return the matching records:
+
+3)if you want to sity like usa then use code like city ="USA";
